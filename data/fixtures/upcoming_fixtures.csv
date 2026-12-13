@@ -1,8 +1,4 @@
 fixture_id,season,matchweek,kickoff_utc,home_team,away_team
-2026-27_mw15_fulham_brentford,2026_27,15,2026-12-12T15:00:00Z,Fulham,Brentford
-2026-27_mw15_ipswich_newcastle-united,2026_27,15,2026-12-12T15:00:00Z,Ipswich,Newcastle
-2026-27_mw15_liverpool_leeds,2026_27,15,2026-12-12T15:00:00Z,Liverpool,Leeds
-2026-27_mw15_manchester-city_chelsea,2026_27,15,2026-12-12T17:30:00Z,Man City,Chelsea
 2026-27_mw15_arsenal_bournemouth,2026_27,15,2026-12-13T14:00:00Z,Arsenal,Bournemouth
 2026-27_mw15_brighton_everton,2026_27,15,2026-12-13T14:00:00Z,Brighton,Everton
 2026-27_mw15_sunderland_nottingham-forest,2026_27,15,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest
