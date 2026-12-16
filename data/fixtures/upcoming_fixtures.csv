@@ -1,2 +1,11 @@
 fixture_id,season,matchweek,kickoff_utc,home_team,away_team
-2026-27_mw15_hull-city_tottenham-hotspur,2026_27,15,2026-12-14T20:00:00Z,Hull City,Tottenham
+2026-27_mw16_brentford_newcastle-united,2026_27,16,2026-12-19T12:30:00Z,Brentford,Newcastle
+2026-27_mw16_bournemouth_coventry-city,2026_27,16,2026-12-19T15:00:00Z,Bournemouth,Coventry City
+2026-27_mw16_leeds_fulham,2026_27,16,2026-12-19T15:00:00Z,Leeds,Fulham
+2026-27_mw16_manchester-city_hull-city,2026_27,16,2026-12-19T15:00:00Z,Man City,Hull City
+2026-27_mw16_liverpool_tottenham-hotspur,2026_27,16,2026-12-19T17:30:00Z,Liverpool,Tottenham
+2026-27_mw16_brighton_ipswich,2026_27,16,2026-12-20T14:00:00Z,Brighton,Ipswich
+2026-27_mw16_nottingham-forest_everton,2026_27,16,2026-12-20T14:00:00Z,Nott'm Forest,Everton
+2026-27_mw16_sunderland_crystal-palace,2026_27,16,2026-12-20T14:00:00Z,Sunderland,Crystal Palace
+2026-27_mw16_arsenal_manchester-united,2026_27,16,2026-12-20T16:30:00Z,Arsenal,Man United
+2026-27_mw16_chelsea_aston-villa,2026_27,16,2026-12-21T20:00:00Z,Chelsea,Aston Villa
