@@ -1,4 +1,11 @@
 fixture_id,season,matchweek,kickoff_utc,home_team,away_team
-2026-27_mw17_coventry-city_chelsea,2026_27,17,2026-12-27T14:00:00Z,Coventry City,Chelsea
-2026-27_mw17_manchester-united_nottingham-forest,2026_27,17,2026-12-27T16:30:00Z,Man United,Nott'm Forest
-2026-27_mw17_crystal-palace_arsenal,2026_27,17,2026-12-27T19:00:00Z,Crystal Palace,Arsenal
+2026-27_mw18_hull-city_leeds,2026_27,18,2026-12-29T19:30:00Z,Hull City,Leeds
+2026-27_mw18_tottenham-hotspur_brighton,2026_27,18,2026-12-29T19:30:00Z,Tottenham,Brighton
+2026-27_mw18_everton_manchester-city,2026_27,18,2026-12-29T20:15:00Z,Everton,Man City
+2026-27_mw18_coventry-city_brentford,2026_27,18,2026-12-30T19:30:00Z,Coventry City,Brentford
+2026-27_mw18_crystal-palace_bournemouth,2026_27,18,2026-12-30T19:30:00Z,Crystal Palace,Bournemouth
+2026-27_mw18_fulham_arsenal,2026_27,18,2026-12-30T19:30:00Z,Fulham,Arsenal
+2026-27_mw18_manchester-united_sunderland,2026_27,18,2026-12-30T19:30:00Z,Man United,Sunderland
+2026-27_mw18_newcastle-united_nottingham-forest,2026_27,18,2026-12-30T19:30:00Z,Newcastle,Nott'm Forest
+2026-27_mw18_aston-villa_liverpool,2026_27,18,2026-12-30T20:15:00Z,Aston Villa,Liverpool
+2026-27_mw18_ipswich_chelsea,2026_27,18,2026-12-30T20:15:00Z,Ipswich,Chelsea
